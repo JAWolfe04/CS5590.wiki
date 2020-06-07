@@ -100,7 +100,7 @@ try {
 ### Output
 The output was 100 numbers in ascending order in a list.
 [Merge Sort Output](https://github.com/JAWolfe04/CS5590/tree/master/ICP-9/Output/MergeSortOutput.txt)  
-![Run Merge Sort](https://github.com/JAWolfe04/CS5590/tree/master/ICP-9/Documentation/Run%20Mergesort.png)
+![Run Merge Sort](https://raw.githubusercontent.com/JAWolfe04/CS5590/master/ICP-9/Documentation/Run%20Mergesort.png)
 
 # Depth First Search
 
@@ -116,7 +116,7 @@ graph.put(5, Arrays.asList(1,4,6,7));
 graph.put(6, Arrays.asList(1,2,5,7));
 graph.put(7, Arrays.asList(1,2,4,5,6));
 ```
-![Graph](https://github.com/JAWolfe04/CS5590/tree/master/ICP-9/Documentation/graph.png)
+![Graph](https://raw.githubusercontent.com/JAWolfe04/CS5590/master/ICP-9/Documentation/graph.png)
 
 ### Steps
 [Source Code](https://github.com/JAWolfe04/CS5590/tree/master/ICP-9/DSF/dfs/src/main/java/icp9/dfs/App.java)  
@@ -175,8 +175,8 @@ The output is a string of edges connecting the depth first search. Reporting the
 ```
 1->2 2->3 2->4 4->5 5->6 6->7
 ``` 
-![Graph DFS](https://github.com/JAWolfe04/CS5590/tree/master/ICP-9/Documentation/graphDFS.png)
-![Run DFS](https://github.com/JAWolfe04/CS5590/tree/master/ICP-9/Documentation/Run%20DFS.png)
+![Graph DFS](https://raw.githubusercontent.com/JAWolfe04/CS5590/master/ICP-9/Documentation/graphDFS.png)
+![Run DFS](https://raw.githubusercontent.com/JAWolfe04/CS5590/master/ICP-9/Documentation/Run%20DFS.png)
 
 # Youtube Video
 [![Video Demonstration](https://img.youtube.com/vi/GkB6dTRYBfw/0.jpg)](https://www.youtube.com/watch?v=GkB6dTRYBfw)
