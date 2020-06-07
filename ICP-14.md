@@ -134,7 +134,7 @@ AUC = 1.0
 Random Forest Model:
 AUC = 1.0
 ```
-![Classification Results](https://github.com/JAWolfe04/CS5590/blob/master/ICP-14/Documentation/Classification_Results.png)
+![Classification Results](https://raw.githubusercontent.com/JAWolfe04/CS5590/master/ICP-14/Documentation/Classification_Results.png)
 
 ## Conclusion
 The ability for the Decision Tree model and Random Forest Tree model to correctly predict the diagnosis of nephritis is not surprising because the diagnosis is made via a decision tree of these symptoms.
@@ -210,7 +210,7 @@ Cluster Center:
 [0.62, 6.31, 25.37]
 [0.55, 3.53, 11.8]
 ```
-![K Means Results](https://github.com/JAWolfe04/CS5590/blob/master/ICP-14/Documentation/K_Means_Results.png)
+![K Means Results](https://raw.githubusercontent.com/JAWolfe04/CS5590/master/ICP-14/Documentation/K_Means_Results.png)
 
 ## Conclusion
 The model does provides a decent grouping, thus there is a good relationship between readmitted, time_in_hospital and num_medications.
@@ -340,7 +340,7 @@ The RSME and Adjusted R-squared show that this is not a good model for predictin
 RSME: 43.26
 R2: 0.41
 ```
-![Linear Regression Results](https://github.com/JAWolfe04/CS5590/blob/master/ICP-14/Documentation/Linear_Regression_Results.png)
+![Linear Regression Results](https://raw.githubusercontent.com/JAWolfe04/CS5590/master/ICP-14/Documentation/Linear_Regression_Results.png)
 
 ### Conclusion
 This model poorly explains the price of a car showing there is more to the price than these statistics alone.  
@@ -456,7 +456,7 @@ F1: 0.54
 Precision: 0.61
 Recall: 0.53
 ```
-![Logistic Regression Results](https://github.com/JAWolfe04/CS5590/blob/master/ICP-14/Documentation/Log_Regression_Results.png)
+![Logistic Regression Results](https://raw.githubusercontent.com/JAWolfe04/CS5590/master/ICP-14/Documentation/Log_Regression_Results.png)
 
 ### Conclusion
 This is not a good model for predicting symboling.
