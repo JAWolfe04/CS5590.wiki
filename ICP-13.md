@@ -118,7 +118,7 @@ This algorithm searches for paths by checking all adjacent nodes, then checking 
 Dataset<Row> bfs = graph.bfs().fromExpr("id = 50").toExpr("id = 76").maxPathLength(3).run();
 ```
 
-![Run App](https://github.com/JAWolfe04/CS5590/tree/master/ICP-13/Documentation/Run%20App.png)
+![Run App](https://raw.githubusercontent.com/JAWolfe04/CS5590/master/ICP-13/Documentation/Run%20App.png)
 
 # Limitations
 * The input required strings otherwise there was a mismatch error
